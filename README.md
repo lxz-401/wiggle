@@ -8,6 +8,30 @@ Wiggle is a GNOME 45+ port/fix for the scaling effect from [Jiggle](https://gith
 
 [<img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extensions-badge/master/get-it-on-ego.svg?sanitize=true" alt="Get it on GNOME Extensions" height="100" align="middle">][EGO]
 
+### From this checkout (local install)
+
+Works on GNOME Shell 46–51 (tested on GNOME Shell 51.2, Wayland):
+
+```sh
+UUID=wiggle@mechtifs
+DEST=$HOME/.local/share/gnome-shell/extensions/$UUID
+
+mkdir -p "$DEST"
+cp -r const.js cursor.js effect.js extension.js history.js prefs.js \
+      metadata.json icons schemas "$DEST"/
+glib-compile-schemas "$DEST/schemas"
+```
+
+GNOME Shell only scans the extension directory at session start, so log out and
+back in once after installing. Then enable it:
+
+```sh
+gnome-extensions enable wiggle@mechtifs
+```
+
+If the cursor stays hidden after an update, disable and re-enable the extension
+from the Extensions app.
+
 ## Screenshots
 
 ![Demonstration](https://github.com/mechtifs/wiggle/assets/18751876/763866b7-d760-4040-9474-3cf1cf93d5a8)

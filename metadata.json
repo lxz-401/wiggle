@@ -4,11 +4,14 @@
   "shell-version": [
     "46",
     "47",
-    "48"
+    "48",
+    "49",
+    "50",
+    "51"
   ],
   "url": "https://github.com/mechtifs/wiggle",
   "uuid": "wiggle@mechtifs",
   "settings-schema": "org.gnome.shell.extensions.wiggle",
   "gettext-domain": "gnome-shell-extension-wiggle",
-  "version": 5
+  "version": 6
 }
